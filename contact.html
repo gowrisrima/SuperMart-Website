@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact | SuperMart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="contact-page">
+
+<!-- Navbar -->
+<header class="navbar">
+  <div class="logo">SuperMart</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Shop</a>
+    <a href="recipes.html">Recipes</a>
+    <a href="ourstory.html">Our Story</a>
+  </nav>
+</header>
+
+<!-- Page Title -->
+<section class="page-title">
+  <h1>Contact Us</h1>
+  <p>We’d love to hear from you!</p>
+</section>
+
+<!-- Contact Form and Info -->
+<section class="contact-content">
+  <div class="contact-card">
+    <h2>Get in Touch</h2>
+    <form id="contactForm">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+  <div class="contact-card">
+    <h2>Contact Info</h2>
+    <p><strong>Address:</strong> 123 SuperMart Street, Chennai, India</p>
+    <p><strong>Email:</strong> WorldMart@supermart.com</p>
+    <p><strong>Phone:</strong> +1 234 567 890</p>
+    <p><strong>Hours:</strong> Mon – Fri, 9am – 6pm</p>
+  </div>
+</section>
+
+<style>
+    /* === Contact Page Styles === */
+.contact-page {
+  padding: 20px 30px;
+  background: #f6f6f6;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Page Title */
+.contact-page .page-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.contact-page .page-title h1 {
+  font-size: 32px;
+  color: #27ae60;
+  margin-bottom: 8px;
+}
+
+.contact-page .page-title p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* Contact Content Grid */
+.contact-page .contact-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+
+/* Contact Card */
+.contact-page .contact-card {
+  background: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.contact-page .contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.contact-page .contact-card h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: #27ae60;
+}
+
+/* Form Styles */
+.contact-page form input,
+.contact-page form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.contact-page form button {
+  padding: 12px 20px;
+  background: #27ae60;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.contact-page form button:hover {
+  background: #219150;
+}
+
+/* Navbar Active Link */
+.contact-page .navbar a.active {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .contact-page .contact-content {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-page .page-title h1 {
+    font-size: 28px;
+  }
+}
+
+</style>
+
+
+
+<footer class="footer">
+  <!-- Top Footer -->
+  <div class="footer-top">
+    <div class="footer-column">
+      <a href="#">About us</a>
+      <a href="#">Contact us</a>
+      <a href="#">Customer Service</a>
+      <a href="#">FAQs</a>
+      <a href="#">Sitemap</a>
+    </div>
+
+    <div class="footer-column">
+      <a href="#">Terms of Service</a>
+      <a href="#">Refund policy</a>
+      <a href="#">Press</a>
+    </div>
+
+    <div class="footer-payments">
+      <img src="images/visa.jpg" alt="Visa">
+      <img src="images/mastercard.png" alt="Mastercard">
+      <img src="images/applepay.jpg" alt="Apple Pay">
+    </div>
+  </div>
+
+  <!-- Bottom Footer -->
+  <div class="footer-bottom">
+    <div class="social-icons">
+      <a href="#">🌐</a>
+      <a href="#">🐦</a>
+      <a href="#">📸</a>
+      <a href="#">▶️</a>
+      <a href="#">💼</a>
+    </div>
+
+    <p>© 2026 SuperMart.</p>
+  </div>
+</footer>
+
+</body>
+</html>
+

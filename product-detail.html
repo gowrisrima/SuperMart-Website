@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Detail | SuperMart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="loadProduct()">
+
+<header class="navbar">
+  <div class="logo">SuperMart</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Shop</a>
+    <a href="recipes.html">Recipes</a>
+    <a href="ourstory.html">Our Story</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="header-buttons">
+    <div class="cart-menu">
+      🛒 Cart (<span id="cartCount">0</span>)
+      <div class="dropdown" id="cartDropdown"></div>
+    </div>
+    <div class="wishlist-menu">
+      ❤️ Wishlist
+      <div class="dropdown" id="wishlistDropdown"></div>
+    </div>
+  </div>
+</header>
+
+<!-- Breadcrumb -->
+<div class="breadcrumb">
+  Shop &gt; <span id="productName"></span>
+</div>
+
+<!-- Product Detail Layout -->
+<div class="product-detail">
+
+  <!-- LEFT : Image Section -->
+  <div class="product-images">
+    <div class="main-image">
+      <img id="productImage" src="" alt="Product">
+    </div>
+  </div> <!-- ✅ CLOSED properly -->
+
+  <!-- RIGHT : Info Section -->
+  <div class="product-info">
+    <h1 id="productTitle"></h1>
+
+    <div class="rating" id="productRating"></div>
+
+    <div class="price-box">
+      <span class="price" id="productPrice"></span>
+      <span class="old-price">₹199</span>
+    </div>
+
+    <p class="description">
+      Your new cooking BFF! Perfect for everyday meals and healthy living.
+    </p>
+
+    <div class="buttons">
+      <button class="btn-outline" id="cartBtn" onclick="toggleCart()">ADD TO CART</button>
+      <button class="btn-dark" onclick="buyNow()">BUY NOW</button>
+    </div>
+
+    <div class="wishlist" id="wishlistBtn" onclick="toggleWishlist()">♡ WISHLIST</div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-column">
+      <a href="#">About us</a>
+      <a href="#">Contact us</a>
+      <a href="#">Customer Service</a>
+      <a href="#">FAQs</a>
+      <a href="#">Sitemap</a>
+    </div>
+
+    <div class="footer-column">
+      <a href="#">Terms of Service</a>
+      <a href="#">Refund policy</a>
+      <a href="#">Press</a>
+    </div>
+
+    <div class="footer-payments">
+      <img src="images/visa.jpg" alt="Visa">
+      <img src="images/mastercard.png" alt="Mastercard">
+      <img src="images/applepay.jpg" alt="Apple Pay">
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="social-icons">
+      <a href="#">🌐</a>
+      <a href="#">🐦</a>
+      <a href="#">📸</a>
+      <a href="#">▶️</a>
+      <a href="#">💼</a>
+    </div>
+    <p>© 2026 SuperMart.</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

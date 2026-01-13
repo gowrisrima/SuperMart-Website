@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Story | SuperMart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="story-page">
+
+<!-- Navbar -->
+<header class="navbar">
+  <div class="logo">SuperMart</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Shop</a>
+    <a href="recipes.html">Recipes</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<!-- Page Title -->
+<section class="page-title">
+  <h1>Our Story</h1>
+  <p>Discover the journey behind SuperMart</p>
+</section>
+
+<!-- Story Sections -->
+<section class="story-content">
+  <div class="story-card">
+    <h2>Founded with Passion</h2>
+    <p>SuperMart was founded with the mission to make quality products accessible to everyone. Our journey began with a small team and a big dream.</p>
+  </div>
+
+  <div class="story-card">
+    <h2>Our Values</h2>
+    <p>We believe in sustainability, quality, and community. Every product we sell is carefully chosen to meet our high standards and delight our customers.</p>
+  </div>
+
+  <div class="story-card">
+    <h2>Looking Ahead</h2>
+    <p>We continue to innovate and grow, ensuring our customers get the best shopping experience. Our story is just beginning, and we’re excited to have you with us!</p>
+  </div>
+</section>
+
+<style>
+    /*Story Page Styles*/
+.story-page {
+  padding: 20px 30px;
+  background: #f6f6f6;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Page Title */
+.story-page .page-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.story-page .page-title h1 {
+  font-size: 32px;
+  color: #27ae60;
+  margin-bottom: 8px;
+}
+
+.story-page .page-title p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* Story Content Grid */
+.story-page .story-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+
+/* Story Card */
+.story-page .story-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.story-page .story-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.story-page .story-card h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: #27ae60;
+}
+
+.story-page .story-card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Navbar Active Link */
+.story-page .navbar a.active {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+/* Responsive tweaks for mobile */
+@media (max-width: 600px) {
+  .story-page .story-content {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .story-page .page-title h1 {
+    font-size: 28px;
+  }
+}
+
+</style>
+
+
+<!-- FOOTER (now inside body) -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-column">
+      <a href="#">About us</a>
+      <a href="#">Contact us</a>
+      <a href="#">Customer Service</a>
+      <a href="#">FAQs</a>
+      <a href="#">Sitemap</a>
+    </div>
+
+    <div class="footer-column">
+      <a href="#">Terms of Service</a>
+      <a href="#">Refund policy</a>
+      <a href="#">Press</a>
+    </div>
+
+    <div class="footer-payments">
+      <img src="images/visa.jpg" alt="Visa">
+      <img src="images/mastercard.png" alt="Mastercard">
+      <img src="images/applepay.jpg" alt="Apple Pay">
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="social-icons">
+      <a href="#">🌐</a>
+      <a href="#">🐦</a>
+      <a href="#">📸</a>
+      <a href="#">▶️</a>
+      <a href="#">💼</a>
+    </div>
+    <p>© 2026 SuperMart.</p>
+  </div>
+</footer>
+</body>
+</html>
+

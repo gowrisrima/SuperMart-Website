@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SuperMart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar">
+  <div class="left">
+    <span>World</span>
+    <span>Mart</span>
+  </div>
+  <div class="right" id="userArea">
+  <a href="login.html">Login / Register</a>
+</div>
+
+</div>
+
+<!-- Navbar -->
+<header class="navbar">
+  <div class="logo">SuperMart</div>
+  <nav>
+    <a href="products.html">Shop</a>
+    <a href="ourstory.html">Our Story</a>
+    <a href="recipes.html">Recipes</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-image"></div>
+  <div class="hero-text">
+    <h1>Fresh Groceries Delivered to Your Door</h1>
+    <p>Shop quality products across categories</p>
+    <a href="products.html" class="btn-primary">Shop Now</a>
+  </div>
+</section>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const userArea = document.getElementById("userArea");
+  const username = localStorage.getItem("username");
+
+  if (username) {
+    // Directly show username + logout button
+    userArea.innerHTML = `
+      <span class="avatar">👤</span>
+      <span class="username">${username}</span>
+      <button class="logout-btn" onclick="logout()">Logout</button>
+    `;
+  }
+});
+</script>
+
+<footer class="footer">
+  <!-- Top Footer -->
+  <div class="footer-top">
+    <div class="footer-column">
+      <a href="#">About us</a>
+      <a href="#">Contact us</a>
+      <a href="#">Customer Service</a>
+      <a href="#">FAQs</a>
+      <a href="#">Sitemap</a>
+    </div>
+
+    <div class="footer-column">
+      <a href="#">Terms of Service</a>
+      <a href="#">Refund policy</a>
+      <a href="#">Press</a>
+    </div>
+
+    <div class="footer-payments">
+      <img src="images/visa.jpg" alt="Visa">
+      <img src="images/mastercard.png" alt="Mastercard">
+      <img src="images/applepay.jpg" alt="Apple Pay">
+    </div>
+  </div>
+
+  <!-- Bottom Footer -->
+  <div class="footer-bottom">
+    <div class="social-icons">
+      <a href="#">🌐</a>
+      <a href="#">🐦</a>
+      <a href="#">📸</a>
+      <a href="#">▶️</a>
+      <a href="#">💼</a>
+    </div>
+
+    <p>© 2026 SuperMart.</p>
+  </div>
+</footer>
+
+<script src="auth.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+

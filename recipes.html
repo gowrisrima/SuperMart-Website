@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Recipes | SuperMart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+  <div class="logo">SuperMart</div>
+   <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Shop</a>
+    <a href="ourstory.html">Our Story</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<!-- Page Title -->
+<section class="page-title">
+  <h1>Easy Recipes</h1>
+  <p>Cook delicious food using SuperMart products</p>
+</section>
+
+<!-- Filter -->
+<div class="controls">
+  <select onchange="filterRecipe(this.value)">
+    <option value="all">All Categories</option>
+    <option value="Breakfast">Breakfast</option>
+    <option value="Healthy">Healthy</option>
+    <option value="Snack">Snack</option>
+    <option value="Dessert">Dessert</option>
+    <option value="Beverage">Beverage</option>
+  </select>
+</div>
+
+<!-- Recipe List -->
+ <body class="recipe-page">
+<div id="recipeList" class="grid"></div>
+
+
+<style>
+/*Recipe Page Styles */
+.recipe-page {
+  padding: 20px 30px;
+  background: #f6f6f6;
+  min-height: 100vh;
+}
+
+/* Page title */
+.recipe-page .page-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.recipe-page .page-title h1 {
+  font-size: 32px;
+  color: #27ae60;
+}
+
+.recipe-page .page-title p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* Controls / Filters */
+.recipe-page .controls {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.recipe-page .controls select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Recipe grid */
+.recipe-page .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* Recipe card */
+.recipe-page .recipe-card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.recipe-page .recipe-card:hover {
+  transform: translateY(-5px);
+}
+
+.recipe-page .recipe-card h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #333;
+}
+
+.recipe-page .recipe-card p {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.recipe-page .badge {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 10px;
+  background: #2752ae;
+  color: #fff;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* Navbar overrides for recipe page active link */
+.recipe-page .navbar a.active {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+</style>
+
+
+<!-- FOOTER  -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-column">
+      <a href="#">About us</a>
+      <a href="#">Contact us</a>
+      <a href="#">Customer Service</a>
+      <a href="#">FAQs</a>
+      <a href="#">Sitemap</a>
+    </div>
+
+    <div class="footer-column">
+      <a href="#">Terms of Service</a>
+      <a href="#">Refund policy</a>
+      <a href="#">Press</a>
+    </div>
+
+    <div class="footer-payments">
+      <img src="images/visa.jpg" alt="Visa">
+      <img src="images/mastercard.png" alt="Mastercard">
+      <img src="images/applepay.jpg" alt="Apple Pay">
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="social-icons">
+      <a href="#">🌐</a>
+      <a href="#">🐦</a>
+      <a href="#">📸</a>
+      <a href="#">▶️</a>
+      <a href="#">💼</a>
+    </div>
+    <p>© 2026 SuperMart.</p>
+  </div>
+</footer>
+
+<script src="recipes.js"></script>
+</body>
+</html>
+

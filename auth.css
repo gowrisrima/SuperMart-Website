@@ -1,0 +1,111 @@
+body {
+  background: #f3f3f3;
+  font-family: Arial, sans-serif;
+}
+
+.auth-box {
+  width: 320px;
+  background: #fff;
+  padding: 25px;
+  margin: 100px auto;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.auth-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.auth-box button {
+  width: 100%;
+  padding: 10px;
+  background: #ff9900;
+  border: none;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.auth-box button:hover {
+  background: #e68a00;
+}
+
+.auth-box p {
+  text-align: center;
+  margin-top: 12px;
+}
+
+.auth-box a {
+  color: #007185;
+  text-decoration: none;
+}
+
+
+/* ===== User Menu (Top Right) ===== */
+.user-menu {
+  position: relative;
+  display: inline-block;
+  font-family: inherit;
+}
+
+.username {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.username:hover {
+  background: #f2f2f2;
+}
+
+/* Dropdown */
+.dropdown {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 110%;
+  background: #ffffff;
+  min-width: 140px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  overflow: hidden;
+  z-index: 100;
+}
+
+.dropdown button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.dropdown button:hover {
+  background: #f5f5f5;
+}
+
+/* Show dropdown */
+.dropdown.show {
+  display: block;
+}
